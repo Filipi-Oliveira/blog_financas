@@ -1,5 +1,5 @@
 /* ================================
-   Reset e Configurações Globais
+   Reset and Global Settings
    ================================ */
 * {
     margin: 0;
@@ -34,7 +34,7 @@ body {
 }
 
 /* ================================
-   Header e Navegação
+   Header and Navigation
    ================================ */
 header {
     background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
@@ -716,7 +716,7 @@ footer {
 }
 
 /* ================================
-   Responsividade
+   Responsiveness
    ================================ */
 @media (max-width: 768px) {
     header .container {
@@ -811,7 +811,7 @@ footer {
 }
 
 /* ================================
-   Animações e Transições
+   Animations and Transitions
    ================================ */
 @media (prefers-reduced-motion: no-preference) {
     * {
@@ -819,7 +819,7 @@ footer {
     }
 }
 
-/* Loading animation para melhor UX */
+/* Loading animation for better UX */
 .content-card,
 .benefit-item,
 .faq-item {
